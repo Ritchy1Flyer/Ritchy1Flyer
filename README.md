@@ -17,7 +17,7 @@ Je conçois, sécurise et déploie des systèmes intelligents de bout en bout : 
 | **[private-llm-rag-workspace](https://github.com/Ritchy1Flyer/private-llm-rag-workspace)** | IA & RAG souverain | Python, FastAPI, PostgreSQL (`pgvector`), Ollama, Docker, Pytest, GitHub Actions |
 | **[abreu_smart_v2](https://github.com/Ritchy1Flyer/abreu_smart_v2)** | IoT temps réel (Agritech) | C++ (ESP32, DS18B20, HC-SR04), MQTT Mosquitto, FastAPI, TimescaleDB, Flutter, Docker |
 | **[docker-security-audit_web_avancee](https://github.com/Ritchy1Flyer/docker-security-audit_web_avancee)** | DevSecOps & Observabilité | FastAPI, PostgreSQL, Docker hardening, Trivy, Hadolint, Prometheus, Grafana, CI/CD |
-| **[projet-cloud-openshift](https://github.com/Ritchy1Flyer/pojet_cloud_openshif)** | Cloud & Sécurité Réseau | OpenShift Virtualization, Architecture 3-tiers, `iptables`, Kubernetes NetworkPolicies |
+| **[projet-cloud-openshift](https://github.com/Ritchy1Flyer/projet-cloud-openshift)** | Cloud & Sécurité Réseau | OpenShift Virtualization, Architecture 3-tiers, `iptables`, Kubernetes NetworkPolicies |
 | **[architecture-micro-service-pharma-sn](https://github.com/Ritchy1Flyer/architecture-micro-service-pharma-sn)** | Architecture Microservices | PHP, API Gateway, RabbitMQ, Docker Compose, Postman |
 
 ---
