@@ -5,7 +5,7 @@
 Je conçois, sécurise et déploie des systèmes intelligents de bout en bout : du capteur physique et des modèles IA jusqu'aux API, bases de données et infrastructures conteneurisées prêtes pour la production.
 
 - Basé au Sénégal (Dakar / Thiès) | Ouvert aux opportunités (stage M2, alternance, premier poste, remote)
-- LinkedIn : [linkedin.com/in/diegane-seck-16711b322](https://www.linkedin.com/in/diegane-seck-16711b322/)
+- LinkedIn : [linkedin.com/in/diegane-seck](https://www.linkedin.com/in/diegane-seck/)
 - Contact : `diegane.seck@uadb.edu.sn`
 
 ---
